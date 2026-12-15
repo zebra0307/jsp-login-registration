@@ -1,0 +1,12 @@
+{
+  "name": "assignment-8-mongodb-aggregation",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node average-age-by-city.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.12.0",
+    "dotenv": "^16.4.7"
+  }
+}
